@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { io } from "socket.io-client";
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://karogo-backend.onrender.com";
 
 export default function App() {
   const [connected, setConnected] = useState(false);
